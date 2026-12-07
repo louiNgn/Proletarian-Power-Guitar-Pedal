@@ -1,0 +1,24 @@
+Reference,Qty,Value,Links to where I bought it,Cost
+BT1,1,9V,https://shopee.vn/H%E1%BB%98P-10-VI%C3%8AN-PIN-VU%C3%94NG-9V-GOLTOE.-PIN-MICRO-KH%C3%94NG-D%C3%82Y-%C4%90%E1%BB%92-%C4%90I%E1%BB%86N-T%E1%BB%AC-i.1175586038.57600632028?extraParams=%7B%22display_model_id%22%3A277115133315%2C%22model_selection_logic%22%3A3%7D&image_ids=vn-11134207-820l4-miixyjuey5u0b7&incoming_source=srp&rModelId=277115133315&vItemId=49610269233&vModelId=400901112984&vShopId=1506174776,$2.00
+"C0,C2",2,47uF (polarized),https://banlinhkien.com/tu-hoa-47uf-35v-5x11mm-10-chiec-p22290859.html ,$0.19
+C1,1,470nF (polarized,https://banlinhkien.com/tu-hoa-0.47uf-50v-5x11mm-10-chiec-p22290821.html ,$0.15
+C3,1,100 pF (unpolarized),https://banlinhkien.com/tu-tantalum-101100pf-dip5.08-su-vang-10pcs-p6650481.html,$0.11
+"C4,C6,C8",3,220 nF (unpolarized),https://banlinhkien.com/tu-tantalum-2240.22uf-50v-dip5.08-su-vang-10c-p6650487.html,$0.08
+C5,1,1uF (polarized),https://banlinhkien.com/tu-hoa-1uf-50v-4x7mm-10-chiec-p22290839.html,$0.11
+"C9,C10",2,1uF (unpolarized),https://banlinhkien.com/tu-tantalum-1051uf-dip5.08-su-vang-10c-p6650483.html,$0.19
+"D1,D2,D3,D4",4,1N4148,https://banlinhkien.com/diode-1n4148-do35-450ma-100v-1n4148-dip-10c-p16520802.html,$0.10
+"J1,J2",2,NJ2FD-V,https://shopee.vn/Jack-Mic-6.35mm-6P-C%C3%A1i-Ch%C3%A2n-C%E1%BA%AFm-i.61435118.9242256581?extraParams=%7B%22display_model_id%22%3A325683997260%2C%22model_selection_logic%22%3A3%7D&image_ids=vn-11134207-7r98o-lxt5okv8jheh04,$1.18
+"R1,R2,R3,R6",4,10k,Already own,
+R4,1,1M,Already own,
+"R5,R8,R9",3,1k,Already own,
+R10,1,220,Already own,
+"RV1,RV3",2,500k,https://banlinhkien.com/chiet-ap-don-b500k-p6653121.html,$0.15
+RV2,1,20k,https://banlinhkien.com/chiet-ap-cong-tac-b20k-tat1520k-p6648337.html,$0.21
+SW2,1,SW_SPST,https://shopee.vn/C%C3%B4ng-T%E1%BA%AFc-G%E1%BA%A1t-2P-3P-4P-6P-Lo%E1%BA%A1i-T%E1%BB%91t-15A-250VAC-C%C3%B9ng-M%C5%A9-Ch%E1%BB%A5p-Cao-Su-i.967016965.24014959360?extraParams=%7B%22display_model_id%22%3A79397260432%2C%22model_selection_logic%22%3A3%7D&image_ids=vn-11134207-7r98o-ls3nwz5s47us02,$0.68
+SW3,1,SW_DPDT_x2,https://shopee.vn/Eshylala-6-ch%C3%A2n-DPDT-L%C6%B0%E1%BB%9Bi-Hi%E1%BB%87u-%E1%BB%A9ng-%C4%91%C3%A0n-Guitar-t%E1%BA%A1m-th%E1%BB%9Di-B%C3%A0n-%C4%91%E1%BA%A1p-C%C3%B4ng-t%E1%BA%AFc-ch%C3%A2n-H%E1%BB%99p-Stomp-M%E1%BB%9AI--i.288621006.54318723646?extraParams=%7B%22display_model_id%22%3A336572890657%2C%22model_selection_logic%22%3A3%7D&image_ids=sg-11134201-825ab-mtvx9ujzng1w6c,$3.30
+U1,1,TL082,Already own,
+PCB Fabrication,5,,JLCPCB,$17.00
+Acryllic Plates Fabrication,2,,JLCCNC,$30.00
+Nylon standoff kit,1,M2,https://shopee.vn/Urlwall-320-Chi%E1%BA%BFc-M2-M3-M4-Nam-N%E1%BB%AF-L%E1%BB%A5c-Gi%C3%A1c-Nylon-Ph%E1%BA%A7n-C%E1%BB%A9ng-Ph%E1%BB%A5-Ki%E1%BB%87n-%C4%90%E1%BA%B7c-Bi%E1%BB%87t-Spacer-Standoff-V%C3%ADt-Ren-Tr%E1%BB%A5-C%E1%BB%99t-PCB-Bo-M%E1%BA%A1ch-Ch%E1%BB%A7-Standoff-Nh%E1%BB%B1a-Kho%E1%BA%A3ng-C%C3%A1ch-%E1%BB%90c-V%C3%ADt-H%E1%BA%A1t-i.1033654462.14599185120?extraParams=%7B%22display_model_id%22%3A127652497102%2C%22model_selection_logic%22%3A3%7D&image_ids=sg-11134201-7qve2-ljnrzjjo9jpm4cc,$5.82
+Metal standoff kit,1,M3,https://shopee.vn/120-C%C3%81I-M3-M2.5-%C4%90%E1%BB%93ng-thau-C%E1%BB%99t-l%E1%BB%A5c-gi%C3%A1c-Standoff-H%E1%BB%97-tr%E1%BB%A3-Spacer-Tr%E1%BB%A5-c%E1%BB%99t-M3-V%C3%ADt-%C4%90ai-%E1%BB%91c-cho-PCB-Board-M3x6-M3-*-10-M2.5-*-6-i.1619462646.45653054090?extraParams=%7B%22display_model_id%22%3A440292602398%2C%22model_selection_logic%22%3A3%7D&image_ids=sg-11134202-822ww-mi5td0o5o8w47f,$3.97
+,,,Total:,$65.23
