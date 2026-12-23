@@ -18,6 +18,13 @@ The really crappy pedal was very loosely based off of the tube-screamer schemati
 
 [Acrylic_Shields](Acrylic_Shields) contain the STL and .f3d files to the acrylic plates for fixing switches and shield the PCB from the ground.
 
+## build guide (to be edited)
+
+1. Solder everything EXCEPT for SW2
+2. Attach the SPST aviation switch you've bought to the small acrylic plate with the circular hole in the middle.
+3. Only then can you solder the SPST switch on to the board, and mount the fun switch plate on to H5-8 with M2 standoffs and screws of choice (material can be nylon or brass, your choice)
+4. Mount the backplate to the back with M3 screws and standoffs, and plug in a 9V battery.
+
 ## BOM
 
 |Reference                  |Qty|Value               |Links to where I bought it                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |Cost  |
